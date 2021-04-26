@@ -1,12 +1,13 @@
 UniprotLink is a visual plugin for use in SynBioHub, providing a connection to the UniProt protein database.
 
-# Backend:
-## Outline:
+# Outline:
 UniProtBlastMaster.py - The primary python script responsible for SynBioHub plugin connectivity, API calls, and parsing.
 
 BlastMod.java - File for running the UniProt Java API, related .jar files can be found in lib.
 
 UniProt.html - HTML for UX and UI.
+
+# Backend:
 
 ## Protein Determination:
 Determination of whether a SynBioHub component is a protein is necessary, since UniProt is specifically a protein database. This is accomplished by parsing the SBOL file for urls associated with specific tags indicative of protein components (e.g.; http://wiki.synbiohub.org/wiki/Terms/igem#partType/Protein_Domain). If SynBioHub's role tags are overhauled in any future update, this parsing methodology may need to be changed.
